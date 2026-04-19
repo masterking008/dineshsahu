@@ -43,12 +43,19 @@ const About = () => {
         </div>
 
         {/* Asymmetric stats layout */}
-        <div ref={ref} className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+        <motion.div
+          ref={ref}
+          className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start"
+          initial="hidden"
+          animate={isInView ? "visible" : "hidden"}
+          variants={{
+            hidden: {},
+            visible: { transition: { staggerChildren: 0.1, delayChildren: 0.1 } },
+          }}
+        >
           {/* Large featured stat */}
           <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.1 }}
+            variants={{ hidden: { opacity: 0, y: 40 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
             className="md:col-span-5 md:row-span-2"
           >
             <div className="group relative glass-card rounded-3xl p-10 h-full transition-all duration-500 hover:shadow-elevated border border-white/50 overflow-hidden">
@@ -63,9 +70,7 @@ const About = () => {
 
           {/* Stacked stats */}
           <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.2 }}
+            variants={{ hidden: { opacity: 0, y: 40 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
             className="md:col-span-4"
           >
             <div className="group glass-card rounded-2xl p-8 transition-all duration-500 hover:shadow-card border border-white/50">
@@ -76,9 +81,7 @@ const About = () => {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.3 }}
+            variants={{ hidden: { opacity: 0, y: 40 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
             className="md:col-span-3"
           >
             <div className="group glass-card rounded-2xl p-8 transition-all duration-500 hover:shadow-card border border-white/50 bg-foreground text-background">
@@ -89,9 +92,7 @@ const About = () => {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.4 }}
+            variants={{ hidden: { opacity: 0, y: 40 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
             className="md:col-span-7 md:col-start-6"
           >
             <a href="#work" className="group glass-card rounded-2xl p-8 flex items-center justify-between transition-all duration-500 hover:shadow-card border border-white/50 cursor-pointer">
@@ -102,7 +103,7 @@ const About = () => {
               <ArrowUpRight className="w-6 h-6 text-muted-foreground group-hover:text-primary group-hover:translate-x-1 group-hover:-translate-y-1 transition-all" />
             </a>
           </motion.div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

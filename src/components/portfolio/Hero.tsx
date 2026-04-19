@@ -40,7 +40,7 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.2, ease: [0.25, 0.4, 0.25, 1] }}
             >
               <span className="inline-block px-5 py-2.5 rounded-full glass-card text-muted-foreground text-overline uppercase tracking-widest mb-8 shadow-soft">
-                Web & Tech Head · Builder
+                Full Stack Developer · Builder
               </span>
             </motion.div>
 
@@ -74,7 +74,7 @@ const Hero = () => {
               className="flex flex-col sm:flex-row gap-4 lg:ml-16"
             >
               <motion.div whileHover={{ scale: 1.05, y: -2 }} whileTap={{ scale: 0.98 }}>
-                <Button variant="hero" size="lg" className="group shadow-elevated glow-hover" asChild>
+                <Button variant="hero" size="lg" className="group shadow-elevated glow-hover !text-white" asChild>
                   <a href="#work">
                     View Work
                     <ArrowRight className="ml-1 transition-transform group-hover:translate-x-1" />

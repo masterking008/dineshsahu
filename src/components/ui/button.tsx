@@ -16,7 +16,7 @@ const buttonVariants = cva(
         ghost: "hover:bg-secondary hover:text-foreground",
         link: "text-primary underline-offset-4 hover:underline",
         // Apple-style hero buttons
-        hero: "bg-foreground text-background hover:bg-foreground/90 hover:shadow-soft",
+        hero: "bg-foreground text-white hover:bg-foreground/90 hover:shadow-soft",
         "hero-outline": "border border-foreground/20 bg-transparent text-foreground hover:bg-foreground/5 hover:border-foreground/40",
       },
       size: {
