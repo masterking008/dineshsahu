@@ -1,0 +1,69 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background: off-white #FAFAFA -->
+  <rect width="1200" height="630" fill="#FAFAFA"/>
+
+  <!-- Mesh gradient blobs (light, matching hero-mesh) -->
+  <radialGradient id="blob1" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#007AFF" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#007AFF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="blob2" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.07"/>
+    <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="blob3" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.07"/>
+    <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+  </radialGradient>
+
+  <ellipse cx="180" cy="160" rx="520" ry="380" fill="url(#blob1)"/>
+  <ellipse cx="1080" cy="500" rx="400" ry="320" fill="url(#blob2)"/>
+  <ellipse cx="650" cy="300" rx="340" ry="280" fill="url(#blob3)"/>
+
+  <!-- Noise texture overlay (very subtle) -->
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+  <rect width="1200" height="630" filter="url(#noise)" opacity="0.025"/>
+
+  <!-- DS monogram badge -->
+  <rect x="80" y="68" width="60" height="60" rx="14" fill="#111111"/>
+  <text x="110" y="109" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="26" fill="white" text-anchor="middle">DS</text>
+
+  <!-- dins.in label next to badge -->
+  <text x="156" y="105" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="500" font-size="18" fill="#737373" letter-spacing="0.5">dins.in</text>
+
+  <!-- Main name -->
+  <text x="80" y="268" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="96" fill="#111111" letter-spacing="-4">Dinesh</text>
+  <text x="80" y="368" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="96" fill="#007AFF" letter-spacing="-4">Sahu</text>
+
+  <!-- Role line -->
+  <text x="82" y="422" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="400" font-size="24" fill="#737373" letter-spacing="-0.2">Full Stack Developer · IIT Bombay</text>
+
+  <!-- Skill pills -->
+  <rect x="80" y="466" width="178" height="42" rx="21" fill="#007AFF" fill-opacity="0.08" stroke="#007AFF" stroke-opacity="0.25" stroke-width="1.5"/>
+  <text x="169" y="493" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="500" font-size="15" fill="#007AFF" text-anchor="middle">Scalable Products</text>
+
+  <rect x="272" y="466" width="130" height="42" rx="21" fill="#007AFF" fill-opacity="0.08" stroke="#007AFF" stroke-opacity="0.25" stroke-width="1.5"/>
+  <text x="337" y="493" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="500" font-size="15" fill="#007AFF" text-anchor="middle">AI Systems</text>
+
+  <rect x="416" y="466" width="122" height="42" rx="21" fill="#007AFF" fill-opacity="0.08" stroke="#007AFF" stroke-opacity="0.25" stroke-width="1.5"/>
+  <text x="477" y="493" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="500" font-size="15" fill="#007AFF" text-anchor="middle">Cloud · AWS</text>
+
+  <!-- Right side decorative large D — matching hero's giant letter -->
+  <text x="680" y="620" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="900" font-size="580" fill="#111111" fill-opacity="0.025" letter-spacing="-20">D</text>
+
+  <!-- Right accent stat cards (glass-card feel) -->
+  <rect x="900" y="160" width="220" height="100" rx="20" fill="white" fill-opacity="0.7" stroke="#E5E5E5" stroke-width="1.5"/>
+  <text x="920" y="210" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="36" fill="#111111" letter-spacing="-1.5">100K+</text>
+  <text x="920" y="238" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="400" font-size="14" fill="#737373">Users Served</text>
+
+  <rect x="960" y="284" width="200" height="100" rx="20" fill="white" fill-opacity="0.7" stroke="#E5E5E5" stroke-width="1.5"/>
+  <text x="980" y="334" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="36" fill="#111111" letter-spacing="-1.5">25+</text>
+  <text x="980" y="362" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="400" font-size="14" fill="#737373">Web Platforms</text>
+
+  <rect x="920" y="408" width="220" height="100" rx="20" fill="#111111" stroke="#111111" stroke-width="1.5"/>
+  <text x="940" y="458" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="32" fill="#007AFF" letter-spacing="-1">AWS</text>
+  <text x="940" y="486" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="400" font-size="14" fill="rgba(255,255,255,0.6)">Angular · Django · React</text>
+</svg>
